@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.5.1](https://github.com/crafthippie/grimson/compare/v2.5.0...v2.5.1) (2026-11-30)
+
+### Dependencies
+
+* **mise:** update dependency prek to v0.5.12 ([#179](https://github.com/crafthippie/grimson/issues/179)) ([e21327f](https://github.com/crafthippie/grimson/commit/e21327f5d3ce78f3fd6f181129e4d5df515ec486))
+* **patch:** pin quay.io/crafthippie/grimson docker tag to 4b6eafc ([#177](https://github.com/crafthippie/grimson/issues/177)) ([e62aeee](https://github.com/crafthippie/grimson/commit/e62aeee33154d35d972669e397496d886e467de4))
+* **patch:** update ghcr.io/dockhippie/minecraft-vanilla:1.20.1 docker digest to 097b301 ([#178](https://github.com/crafthippie/grimson/issues/178)) ([47ce54e](https://github.com/crafthippie/grimson/commit/47ce54ebbe27d4092da33907dbabe83670931f1e))
+
 ## [2.5.0](https://github.com/crafthippie/grimson/compare/v2.4.5...v2.5.0) (2026-11-23)
 
 ### Features
