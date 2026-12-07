@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.5.2](https://github.com/crafthippie/grimson/compare/v2.5.1...v2.5.2) (2026-12-07)
+
+### Dependencies
+
+* **mise:** update dependency hugo to v0.171.0 ([#180](https://github.com/crafthippie/grimson/issues/180)) ([d553ef4](https://github.com/crafthippie/grimson/commit/d553ef4dc867b1b274f30355975cfedf8923fdf7))
+* **mise:** update dependency hugo to v0.171.1 ([#184](https://github.com/crafthippie/grimson/issues/184)) ([d6c8a08](https://github.com/crafthippie/grimson/commit/d6c8a08c6ba5886b7ca6793ba21a34de0f33adda))
+* **mise:** update dependency prek to v0.6.0 ([#182](https://github.com/crafthippie/grimson/issues/182)) ([7f701fe](https://github.com/crafthippie/grimson/commit/7f701fe23429ce505f099f99749c775a1c77b467))
+* **mise:** update dependency prek to v0.6.1 ([#185](https://github.com/crafthippie/grimson/issues/185)) ([740c77d](https://github.com/crafthippie/grimson/commit/740c77d1edabafd473860c24422667cc1e72f9df))
+* **mise:** update dependency task to v3.55.0 ([#183](https://github.com/crafthippie/grimson/issues/183)) ([376f01c](https://github.com/crafthippie/grimson/commit/376f01cfe3a5bc2d3900af9b48b30112d98d5199))
+* **patch:** pin quay.io/crafthippie/grimson docker tag to 7ed4973 ([#181](https://github.com/crafthippie/grimson/issues/181)) ([54d4055](https://github.com/crafthippie/grimson/commit/54d40550e6a6e7dfa0d0f51adc9f95caec8d01e6))
+
 ## [2.5.1](https://github.com/crafthippie/grimson/compare/v2.5.0...v2.5.1) (2026-11-30)
 
 ### Dependencies
