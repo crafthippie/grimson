@@ -26,6 +26,6 @@ secretGenerator:
 images:
   - name: minecraft-server
     newName: quay.io/crafthippie/grimson
-    newTag: 2.5.3@sha256:1f20f3899c93cc6a0d19a3cc7bb72b284855527997d0b48c753c20a7ff7b23ef
+    newTag: 2.5.4
 
 ...

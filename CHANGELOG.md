@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.5.4](https://github.com/crafthippie/grimson/compare/v2.5.3...v2.5.4) (2026-12-21)
+
+### Dependencies
+
+* **mise:** update dependency hugo to v0.172.4 ([#192](https://github.com/crafthippie/grimson/issues/192)) ([04a40b6](https://github.com/crafthippie/grimson/commit/04a40b69e0a5b6c4ff5daf913654c9fbf50f7552))
+* **mise:** update dependency prek to v0.6.2 ([#193](https://github.com/crafthippie/grimson/issues/193)) ([bb75190](https://github.com/crafthippie/grimson/commit/bb75190324df740980f6966539e91d549022547b))
+* **patch:** pin quay.io/crafthippie/grimson docker tag to 1f20f38 ([#191](https://github.com/crafthippie/grimson/issues/191)) ([db28145](https://github.com/crafthippie/grimson/commit/db2814529a63776ad0de406f189d87b6638eb754))
+
 ## [2.5.3](https://github.com/crafthippie/grimson/compare/v2.5.2...v2.5.3) (2026-12-15)
 
 ### Dependencies
