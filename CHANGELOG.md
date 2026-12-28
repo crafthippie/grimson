@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.5.5](https://github.com/crafthippie/grimson/compare/v2.5.4...v2.5.5) (2026-12-28)
+
+### Dependencies
+
+* **mise:** update dependency hugo to v0.173.0 ([#195](https://github.com/crafthippie/grimson/issues/195)) ([57ee549](https://github.com/crafthippie/grimson/commit/57ee5495a6776934f2f9321417a878904b78b563))
+* **mise:** update dependency hugo to v0.173.1 ([#196](https://github.com/crafthippie/grimson/issues/196)) ([7f1048e](https://github.com/crafthippie/grimson/commit/7f1048eda1786b5f9f881fd53a48d06a6f584d6d))
+* **mise:** update dependency hugo to v0.173.2 ([#198](https://github.com/crafthippie/grimson/issues/198)) ([7209ba3](https://github.com/crafthippie/grimson/commit/7209ba3b679da61e7b3b3ca28f81be3fabd7d309))
+* **patch:** pin quay.io/crafthippie/grimson docker tag to dd665dd ([#194](https://github.com/crafthippie/grimson/issues/194)) ([ae82ff4](https://github.com/crafthippie/grimson/commit/ae82ff4bb5edb9cc2ac7a4157cf8c8e5745fb1a6))
+* **patch:** update ghcr.io/dockhippie/minecraft-vanilla:1.20.1 docker digest to 4f66290 ([#197](https://github.com/crafthippie/grimson/issues/197)) ([d066052](https://github.com/crafthippie/grimson/commit/d066052cb45fbda0a65e7402f83dddf96a9b90b4))
+
 ## [2.5.4](https://github.com/crafthippie/grimson/compare/v2.5.3...v2.5.4) (2026-12-21)
 
 ### Dependencies
